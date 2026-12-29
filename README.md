@@ -1,20 +1,23 @@
-<p align="center">
+<div align="center">
+
+<a href="https://github.com/darling274/instagram-bot">
   <img src="https://i.postimg.cc/mgnp0kq2/af3a84bc-bb94-428d-a563-3cd656d57d95.jpg" alt="instagram-bot banner" width="100%" />
-</p>
+</a>
 
-<h1 align="center">instagram-bot</h1>
+# `instagram-bot`
 
-<p align="center">
-  <strong>Modular Instagram bot built with Node.js</strong>
-</p>
+**Modular Instagram automation bot with a plugin architecture**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/runtime-Node.js%2018%2B-111111?style=for-the-badge" alt="Node.js" />
-  <img src="https://img.shields.io/badge/package%20manager-Yarn-111111?style=for-the-badge" alt="Yarn" />
-  <img src="https://img.shields.io/badge/platform-Termux%20%7C%20Linux-111111?style=for-the-badge" alt="Termux | Linux" />
-</p>
+[![Node.js](https://img.shields.io/badge/Node.js-18%2B-0f172a?style=for-the-badge&logo=node.js&logoColor=38bdf8)](https://nodejs.org/)
+[![Yarn](https://img.shields.io/badge/Yarn-Package%20Manager-0f172a?style=for-the-badge&logo=yarn&logoColor=60a5fa)](https://yarnpkg.com/)
+[![Termux](https://img.shields.io/badge/Termux-Ready-0f172a?style=for-the-badge&logo=gnubash&logoColor=e2e8f0)](https://termux.dev/)
+[![License](https://img.shields.io/badge/License-MIT-0f172a?style=for-the-badge)](LICENSE)
 
 ---
+
+[Installation](#installation) • [Quick Start](#quick-start) • [Project Layout](#project-layout) • [Notes](#notes)
+
+</div>
 
 ## Installation
 
@@ -26,17 +29,30 @@ cd instagram-bot
 yarn install
 ```
 
-## Run
+## Quick Start
 
 ```bash
 node .
 ```
 
-## Structure
+## Project Layout
 
-| Path | Description |
+| Directory / File | Purpose |
 | :--- | :--- |
-| `lib/` | Core utilities and base logic |
-| `plugins/` | Modular commands and features |
-| `session/` | Saved session files (keep private) |
-| `index.js` | Application entry point |
+| `lib/` | Core helpers, socket wrappers, and shared utilities |
+| `plugins/` | Modular command handlers and feature extensions |
+| `session/` | Persistent account session files (keep out of git) |
+| `index.js` | Main entry point loaded by `node .` |
+
+## Notes
+
+- Keep `session/` and any exported credentials private.
+- Re-run `yarn install` after pulling upstream updates if dependencies change.
+
+<div align="center">
+
+---
+
+`darling274/instagram-bot`
+
+</div>
