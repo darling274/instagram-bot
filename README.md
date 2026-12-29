@@ -1,12 +1,12 @@
 <div align="center">
 
 <a href="https://github.com/darling274/instagram-bot">
-  <img src="https://i.postimg.cc/mgnp0kq2/af3a84bc-bb94-428d-a563-3cd656d57d95.jpg" alt="instagram-bot banner" width="100%" />
+  <img src="https://i.postimg.cc/mgnp0kq2/af3a84bc-bb94-428d-a563-3cd656d57d95.jpg" alt="banner" width="100%" />
 </a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=090d16&height=120&section=header&text=darling274%20%2F%20instagram-bot&fontSize=26&fontColor=f8fafc&animation=twinkling" alt="animated header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=090d16&height=120&section=header&animation=twinkling" alt="animated header" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2400&pause=800&color=38BDF8&center=true&vCenter=true&repeat=true&width=720&lines=Modular+Instagram+automation+bot;Termux+%2B+Node.js+%2B+Yarn+%2B+FFmpeg;Plugin-driven+event+architecture;Isolated+sessions+%26+clean+workflows" alt="typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2400&pause=800&color=38BDF8&center=true&vCenter=true&repeat=true&width=720&lines=Modular+automation+bot;Termux+%2B+Node.js+%2B+Yarn+%2B+FFmpeg;Plugin-driven+event+architecture;Isolated+sessions+%26+clean+workflows" alt="typing animation" />
 
 <br />
 
@@ -14,7 +14,6 @@
 [![Package Manager](https://img.shields.io/badge/packages-Yarn-090d16?style=for-the-badge&logo=yarn&logoColor=60a5fa)](https://yarnpkg.com/)
 [![Platform](https://img.shields.io/badge/env-Termux%20%7C%20Linux-090d16?style=for-the-badge&logo=gnubash&logoColor=e2e8f0)](https://termux.dev/)
 [![Media](https://img.shields.io/badge/media-FFmpeg-090d16?style=for-the-badge&logo=ffmpeg&logoColor=a855f7)](https://ffmpeg.org/)
-[![Repo](https://img.shields.io/badge/repo-darling274%2Finstagram--bot-090d16?style=for-the-badge&logo=github&logoColor=f8fafc)](https://github.com/darling274/instagram-bot)
 [![License](https://img.shields.io/badge/license-MIT-090d16?style=for-the-badge)](LICENSE)
 
 <br />
@@ -68,7 +67,7 @@ node .
 node .
 
 # Background session with tmux (if installed)
-tmux new -s igbot "node ."
+tmux new -s bot "node ."
 ```
 
 </details>
@@ -78,7 +77,7 @@ tmux new -s igbot "node ."
 ## <img src="https://skillicons.dev/icons?i=github" width="24" align="absmiddle" /> Architecture
 
 ```text
-instagram-bot/
+.
 ├── index.js        # Entry point invoked by `node .`
 ├── package.json    # Dependencies and metadata
 ├── lib/            # Core utilities, socket helpers, shared logic
@@ -153,6 +152,6 @@ yarn install --network-timeout 100000
 
 <img src="https://capsule-render.vercel.app/api?type=wave&color=090d16&height=95&section=footer&animation=twinkling" alt="animated footer" width="100%" />
 
-`darling274/instagram-bot` • MIT License
+MIT License
 
 </div>
