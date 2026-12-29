@@ -2,9 +2,19 @@
   <img src="https://i.postimg.cc/mgnp0kq2/af3a84bc-bb94-428d-a563-3cd656d57d95.jpg" alt="instagram-bot banner" width="100%" />
 </p>
 
-# instagram-bot
+<h1 align="center">instagram-bot</h1>
 
-Modular Instagram bot with `lib/`, `plugins/`, `session/`, and `index.js`.
+<p align="center">
+  <strong>Modular Instagram bot built with Node.js</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/runtime-Node.js%2018%2B-111111?style=for-the-badge" alt="Node.js" />
+  <img src="https://img.shields.io/badge/package%20manager-Yarn-111111?style=for-the-badge" alt="Yarn" />
+  <img src="https://img.shields.io/badge/platform-Termux%20%7C%20Linux-111111?style=for-the-badge" alt="Termux | Linux" />
+</p>
+
+---
 
 ## Installation
 
@@ -24,7 +34,9 @@ node .
 
 ## Structure
 
-- `lib/` — core utilities and logic
-- `plugins/` — commands and modules
-- `session/` — session files (do not upload to GitHub)
-- `index.js` — entry point
+| Path | Description |
+| :--- | :--- |
+| `lib/` | Core utilities and base logic |
+| `plugins/` | Modular commands and features |
+| `session/` | Saved session files (keep private) |
+| `index.js` | Application entry point |
