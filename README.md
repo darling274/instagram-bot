@@ -4,20 +4,25 @@
   <img src="https://i.postimg.cc/mgnp0kq2/af3a84bc-bb94-428d-a563-3cd656d57d95.jpg" alt="instagram-bot banner" width="100%" />
 </a>
 
-# `instagram-bot`
+<br />
 
-**Modular Instagram automation bot with a plugin architecture**
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0f172a&height=42&section=header&text=INSTAGRAM%20BOT&fontSize=20&fontColor=f8fafc&animation=fadeIn" alt="instagram-bot header" width="100%" />
 
-[![Node.js](https://img.shields.io/badge/Node.js-18%2B-0f172a?style=for-the-badge&logo=node.js&logoColor=38bdf8)](https://nodejs.org/)
-[![Yarn](https://img.shields.io/badge/Yarn-Package%20Manager-0f172a?style=for-the-badge&logo=yarn&logoColor=60a5fa)](https://yarnpkg.com/)
-[![Termux](https://img.shields.io/badge/Termux-Ready-0f172a?style=for-the-badge&logo=gnubash&logoColor=e2e8f0)](https://termux.dev/)
-[![License](https://img.shields.io/badge/License-MIT-0f172a?style=for-the-badge)](LICENSE)
+<br />
 
----
+[![Runtime](https://img.shields.io/badge/runtime-Node.js-0f172a?style=for-the-badge&logo=node.js&logoColor=38bdf8)](https://nodejs.org/)
+[![Package Manager](https://img.shields.io/badge/package%20manager-Yarn-0f172a?style=for-the-badge&logo=yarn&logoColor=60a5fa)](https://yarnpkg.com/)
+[![Platform](https://img.shields.io/badge/platform-Termux%20%7C%20Linux-0f172a?style=for-the-badge&logo=gnubash&logoColor=e2e8f0)](https://termux.dev/)
+[![Media](https://img.shields.io/badge/media-FFmpeg-0f172a?style=for-the-badge&logo=ffmpeg&logoColor=a855f7)](https://ffmpeg.org/)
+[![License](https://img.shields.io/badge/license-MIT-0f172a?style=for-the-badge)](LICENSE)
+
+<br />
 
 [Installation](#installation) • [Quick Start](#quick-start) • [Project Layout](#project-layout) • [Notes](#notes)
 
 </div>
+
+---
 
 ## Installation
 
@@ -53,6 +58,6 @@ node .
 
 ---
 
-`darling274/instagram-bot`
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0f172a&height=36&section=footer&text=darling274%2Finstagram-bot&fontSize=14&fontColor=94a3b8" alt="footer" width="100%" />
 
 </div>
