@@ -34,7 +34,7 @@
 ```bash
 apt update && apt upgrade -y
 pkg i nodejs -y && pkg i yarn -y && pkg i git -y && pkg i ffmpeg -y
-git clone [https://github.com/darling274/instagram-bot.git](https://github.com/darling274/instagram-bot.git)
+git clone https://github.com/darling274/instagram-bot.git
 cd instagram-bot
 yarn install
 ```
